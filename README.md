@@ -7,7 +7,9 @@ Zero-build static HTML on the shared **Opal & Ironstone** brand tokens (`assets/
 ## Sitemap
 - `index.html` — home (hero, programs, education teaser, local `MedicalClinic` schema)
 - `programs.html` — Primary Care · Mind & Mood · Flow · CharmEd · Chronic Care
-- `education.html` — education hub (pillars: nutrition, sleep, mental health, gut health, movement, pediatrics, labs) — fill from Drive
+- `education.html` — education hub, linking to `education/*.html` (nutrition, sleep, mental health, gut health, movement, pediatrics, labs)
+- `programs/*.html` — one page per program
+- `faq.html` — frequently asked questions
 - `insurance.html` — accepted plans
 - `about.html`, `contact.html` (new-patient inquiry → Front Desk triage queue via crewOS `portal-message`)
 
@@ -16,6 +18,7 @@ Zero-build static HTML on the shared **Opal & Ironstone** brand tokens (`assets/
 - **crewhq.bhwmedical.org** — staff (crewOS / HQ)
 
 ## TODO
-- Fill education pillar pages from Google Drive content
-- Add provider bios, FAQ, individual program pages as needed
+- Clinical sign-off on `education/*.html` and `programs/*.html` before publishing
+- Add provider bios
+- Post the Notice of Privacy Practices
 - Confirm geo pin + add Google Business Profile URL to the homepage schema `sameAs`

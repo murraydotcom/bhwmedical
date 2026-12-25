@@ -308,3 +308,44 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;pad
   footer.site .cols{grid-template-columns:1fr 1fr}
 }
 @media(max-width:480px){footer.site .cols{grid-template-columns:1fr}.ix-grid{grid-template-columns:1fr 1fr}}
+
+/* ---------- Guide, program and FAQ pages ---------- */
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+section.tight{padding:64px 0}
+section.closing{padding:0 0 64px}
+.crumbs{font-family:var(--font-ui);font-size:13.5px;font-weight:600;margin-bottom:22px}
+.crumbs a{color:var(--gold-deep);text-decoration:none;padding:8px 0;display:inline-block}
+.crumbs a:hover{text-decoration:underline}
+.steps{counter-reset:step}
+.checks.steps li{counter-increment:step;padding-left:38px}
+.checks.steps li::before{content:counter(step);top:0;width:auto;height:auto;background:none;font-family:var(--font-display);font-size:20px;line-height:1.3;color:var(--gold-deep)}
+.checks li b,.checks li strong,.aside b{color:var(--ink-navy);font-weight:600}
+.checks a,.help-card a,.faq p a,.fineprint a:not(.tlink),.pagehead .lead a{color:var(--gold-deep)}
+.facts{border-top:1px solid var(--line);margin-top:26px}
+.facts div{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-family:var(--font-ui);font-weight:600;font-size:15px;color:var(--ink-navy)}
+.facts dd{font-family:var(--font-serif);font-size:16.5px;color:var(--ink2)}
+.aside{margin-top:30px;padding:20px 24px;background:var(--bg);border:1px solid var(--line);border-radius:14px;font-family:var(--font-serif);font-size:16.5px;color:var(--ink2)}
+.help-card{background:var(--limestone);border:1px solid var(--gold-soft);border-radius:18px;padding:38px 40px}
+.help-card p{font-family:var(--font-serif);font-size:16.5px;color:var(--ink);margin-top:20px}
+.help-card .checks li{color:var(--ink)}
+.fineprint,.fineprint p{font-family:var(--font-serif);font-size:15px;color:var(--ink-soft)}
+.fineprint p+p{margin-top:10px}
+p.fineprint{margin-top:18px}
+.linkrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.linkrow .pill{text-decoration:none;padding:12px 20px}
+.linkrow .pill:hover{border-color:var(--gold)}
+.faq{border-top:1px solid var(--line);margin-top:22px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:18px 36px 18px 0;font-family:var(--font-display);font-size:20px;color:var(--ink-navy);list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:24px;color:var(--gold-deep)}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{font-family:var(--font-serif);font-size:17px;line-height:1.7;padding:0 0 22px;max-width:62ch}
+@media(max-width:1000px){
+  header.site nav{display:none;position:absolute;top:82px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px}
+  header.site nav.open{display:flex}
+  header.site nav a{padding:13px 6px}
+  .menu-btn{display:block}
+}
+@media(max-width:760px){section.tight{padding:48px 0}section.closing{padding:0 0 48px}.help-card{padding:28px 24px}.facts div{gap:14px}}

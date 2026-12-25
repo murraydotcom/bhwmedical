@@ -6,4 +6,17 @@
   <url><loc>https://bhwmedical.org/insurance.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bhwmedical.org/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://bhwmedical.org/contact.html</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bhwmedical.org/faq.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/programs/primary-care.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/programs/mind-mood.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/programs/flow.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/programs/charmed-minds.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/programs/chronic-care.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/nutrition.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/sleep.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/mental-health.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/gut-health.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/movement.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/pediatrics.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bhwmedical.org/education/labs.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
